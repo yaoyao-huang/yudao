@@ -168,4 +168,14 @@ public interface ErrorCodeConstants {
     // ========== 站内信发送 1-002-028-000 ==========
     ErrorCode NOTIFY_SEND_TEMPLATE_PARAM_MISS = new ErrorCode(1_002_028_000, "模板参数({})缺失");
 
+    // ========== 菜品 1-002-029-000 ==========
+    ErrorCode DISH_NOT_FOUND = new ErrorCode(1_002_029_000, "菜品({})缺失");
+    ErrorCode DISH_QUANTITY_ERROR = new ErrorCode(1_002_030_000, "菜品数量({})缺失");
+    // ========== 购物车 1-002-030-000 ==========
+    ErrorCode CART_ITEM_NOT_FOUND = new ErrorCode(1_002_030_000, "购物车项不存在");
+    ErrorCode CART_EMPTY = new ErrorCode(1_002_030_001, "购物车为空，无法下单");
+    // ========== 订单 1-002-031-000 ==========
+    ErrorCode ORDER_NOT_FOUND = new ErrorCode(1_002_031_000, "订单不存在");
+    ErrorCode ORDER_STATUS_CANNOT_CANCEL = new ErrorCode(1_002_032_000, "订单状态不允许取消");
+    ErrorCode ORDER_STATUS_CANNOT_PAY = new ErrorCode(1_002_032_001, "订单状态不允许支付");
 }

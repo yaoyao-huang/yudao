@@ -33,6 +33,7 @@ const { t } = useI18n()
  }
  **/
 const remainingRouter: AppRouteRecordRaw[] = [
+  
   {
     path: '/redirect',
     component: Layout,
@@ -746,7 +747,43 @@ const remainingRouter: AppRouteRecordRaw[] = [
         component: () => import('@/views/iot/ota/firmware/detail/index.vue')
       }
     ]
-  }
+  },
+  {
+    path: '/dish',
+    component: Layout,
+    name: 'Dish',
+    meta: {},
+    children: [
+      {
+        path: 'detail',
+        component: () => import('@/views/system/dish/DishDetail.vue'),
+        name: 'DishDetail',
+        meta: {
+          title: '菜品详情',
+          hidden: true // 👈 很重要：不显示在左侧菜单
+        }
+      }
+    ]
+  },
+  {
+  path: '/order/confirm',
+  component: Layout,
+  name: 'OrderConfirm',
+  meta: {},
+  children: [
+    {
+      path: '',
+      component: () => import('@/views/system/order/confirm.vue'),
+      name: 'OrderConfirm',
+      meta: { 
+        hidden: true,
+        title: '确认订单' 
+      }
+    }
+  ]
+}
 ]
+
+
 
 export default remainingRouter

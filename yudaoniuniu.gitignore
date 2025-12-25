@@ -1,7 +1,0 @@
-.idea/
-*.iml
-target/
-node_modules/
-dist/
-.vite/
-*.log
